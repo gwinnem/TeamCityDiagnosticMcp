@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "TeamCity": {
+    "ServerUrl": "https://teamcity.example.com",
+    "BuildConfigurations": [
+      { "Name": "Main build", "Url": "https://teamcity.example.com/buildConfiguration/MyProject_Build" },
+      { "Name": "Nightly", "Url": "https://teamcity.example.com/viewType.html?buildTypeId=MyProject_Nightly" }
+    ]
+  },
+  "Limits": {
+    "PageSize": 20,
+    "MaxLogLines": 200
+  }
+}

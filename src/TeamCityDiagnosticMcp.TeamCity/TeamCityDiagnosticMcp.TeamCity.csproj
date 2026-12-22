@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>TeamCityDiagnosticMcp.TeamCity</RootNamespace>
+    <AssemblyName>TeamCityDiagnosticMcp.TeamCity</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TeamCityDiagnosticMcp.Core\TeamCityDiagnosticMcp.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="TeamCityDiagnosticMcp.UnitTests" />
+    <InternalsVisibleTo Include="TeamCityDiagnosticMcp.IntegrationTests" />
+    <InternalsVisibleTo Include="TeamCityDiagnosticMcp.SecurityTests" />
+  </ItemGroup>
+</Project>

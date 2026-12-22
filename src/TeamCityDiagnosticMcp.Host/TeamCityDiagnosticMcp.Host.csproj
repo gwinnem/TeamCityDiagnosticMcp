@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>TeamCityDiagnosticMcp.McpHost</RootNamespace>
+    <AssemblyName>TeamCityDiagnosticMcp.Host</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+    <PackageReference Include="Microsoft.Extensions.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TeamCityDiagnosticMcp.Core\TeamCityDiagnosticMcp.Core.csproj" />
+    <ProjectReference Include="..\TeamCityDiagnosticMcp.TeamCity\TeamCityDiagnosticMcp.TeamCity.csproj" />
+    <ProjectReference Include="..\TeamCityDiagnosticMcp.Diagnostics\TeamCityDiagnosticMcp.Diagnostics.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="TeamCityDiagnosticMcp.UnitTests" />
+    <InternalsVisibleTo Include="TeamCityDiagnosticMcp.SecurityTests" />
+    <InternalsVisibleTo Include="TeamCityDiagnosticMcp.ProtocolTests" />
+  </ItemGroup>
+</Project>

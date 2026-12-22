@@ -1,0 +1,11 @@
+bin/
+obj/
+artifacts/
+TestResults/
+coverage/
+reports/
+*.log
+*.user
+.vs/
+.idea/
+_cleanup/

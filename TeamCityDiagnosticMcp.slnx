@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TeamCityDiagnosticMcp.Core/TeamCityDiagnosticMcp.Core.csproj" />
+    <Project Path="src/TeamCityDiagnosticMcp.TeamCity/TeamCityDiagnosticMcp.TeamCity.csproj" />
+    <Project Path="src/TeamCityDiagnosticMcp.Diagnostics/TeamCityDiagnosticMcp.Diagnostics.csproj" />
+    <Project Path="src/TeamCityDiagnosticMcp.Host/TeamCityDiagnosticMcp.Host.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TeamCityDiagnosticMcp.UnitTests/TeamCityDiagnosticMcp.UnitTests.csproj" />
+    <Project Path="tests/TeamCityDiagnosticMcp.IntegrationTests/TeamCityDiagnosticMcp.IntegrationTests.csproj" />
+    <Project Path="tests/TeamCityDiagnosticMcp.SecurityTests/TeamCityDiagnosticMcp.SecurityTests.csproj" />
+    <Project Path="tests/TeamCityDiagnosticMcp.ProtocolTests/TeamCityDiagnosticMcp.ProtocolTests.csproj" />
+  </Folder>
+</Solution>
